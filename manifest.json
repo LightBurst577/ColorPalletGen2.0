@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Color Palette Generator",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Generate beautiful color palettes with different harmony modes using the Color API",
   "permissions": ["clipboardWrite"],
   "host_permissions": ["https://www.thecolorapi.com/*"],
