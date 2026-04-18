@@ -1,0 +1,118 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="main-container">
+      <div class="topbar">
+        <div class="container">
+          <div id="customColorPicker" class="custom-color-picker">
+            <button
+              id="colorPickerBtn"
+              title="Open color picker"
+              class="color-picker-btn"
+            ></button>
+          </div>
+
+          <select id="modes">
+            <option value="monochrome">Monochrome</option>
+            <option value="monochrome-dark">Monochrome dark</option>
+            <option value="monochrome-light">Monochrome light</option>
+            <option value="analogic">Analogic</option>
+            <option value="complement">Complement</option>
+            <option value="analogic-complement">Analogic complement</option>
+            <option value="triad">Triad</option>
+            <option value="quad">Quad</option>
+          </select>
+          <button data-btn="click">Get color scheme</button>
+        </div>
+      </div>
+      <div class="colors" id="colors">
+        <!--COLOR Column -->
+        <div class="color-column">
+          <div class="rectangle default-rectangle"></div>
+          <div class="hex-value">#FF0000</div>
+        </div>
+      </div>
+      <div id="notificationCopyModal" class="notification-modal">
+        <div id="modal-content"></div>
+        <!-- for pop up that is copied-->
+      </div>
+    </main>
+
+    <!-- color Picker Modal (outside main so it's always visible) -->
+    <div id="colorPickerModal" class="color-picker-modal">
+      <div class="color-picker-content">
+        <h3 class="modal-title">Pick a Color</h3>
+
+        <!-- Hue Rainbow Bar -->
+        <div class="hue-container">
+          <div id="hueBar" class="hue-bar"></div>
+          <div id="hueIndicator" class="hue-indicator"></div>
+        </div>
+
+        <!-- Brightness Slider -->
+        <div class="brightness-container">
+          <div class="brightness-header">
+            <label class="brightness-label">Brightness</label>
+            <button id="resetBrightnessBtn" class="reset-btn">Reset</button>
+          </div>
+          <div class="brightness-track-container">
+            <div id="brightnessTrack" class="brightness-track"></div>
+            <div id="brightnessIndicator" class="brightness-indicator"></div>
+            <input
+              id="brightnessSlider"
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              class="brightness-slider"
+            />
+          </div>
+        </div>
+
+        <!-- Eyedropper Button -->
+        <button id="pickerEyeDropper" class="eyedropper-btn">
+          Pick from Screen
+        </button>
+
+        <!-- Hex and RGB Inputs in Modal -->
+        <div class="color-inputs-container">
+          <input
+            type="text"
+            id="modalHexInput"
+            placeholder="#ff0000"
+            maxlength="7"
+            class="color-input hex-input"
+          />
+          <input
+            type="number"
+            id="modalRedInput"
+            placeholder="R"
+            min="0"
+            max="255"
+            class="color-input rgb-input"
+          />
+          <input
+            type="number"
+            id="modalGreenInput"
+            placeholder="G"
+            min="0"
+            max="255"
+            class="color-input rgb-input"
+          />
+          <input
+            type="number"
+            id="modalBlueInput"
+            placeholder="B"
+            min="0"
+            max="255"
+            class="color-input rgb-input"
+          />
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
