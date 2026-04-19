@@ -1,3 +1,5 @@
+https://lightburst577.github.io/ColorPalletGen2.0/
+
 ## About this project
 
 - learn API from Scrimba Course
