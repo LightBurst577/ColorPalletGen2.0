@@ -39,16 +39,37 @@ function closePickerModal() {
   mainContainer.style.display = "block";
 }
 
-// Hue bar click
-hueBar.addEventListener("click", (e) => {
+// Hue bar click and drag
+let isDraggingHue = false;
+
+function updateHueFromPosition(e) {
   const rect = hueBar.getBoundingClientRect();
-  const x = e.clientX - rect.left;
+  const x = Math.max(0, Math.min(e.clientX - rect.left, rect.width));
   currentHue = (x / rect.width) * 360;
   hueIndicator.style.left = x + "px";
 
   const hex = hslToHex(currentHue, 100, currentLightness);
   currentColor = hex;
   updateColorPreview(hex);
+}
+
+hueBar.addEventListener("mousedown", (e) => {
+  isDraggingHue = true;
+  updateHueFromPosition(e);
+});
+
+document.addEventListener("mousemove", (e) => {
+  if (isDraggingHue) {
+    updateHueFromPosition(e);
+  }
+});
+
+document.addEventListener("mouseup", () => {
+  isDraggingHue = false;
+});
+
+hueBar.addEventListener("click", (e) => {
+  updateHueFromPosition(e);
 });
 
 brightnessSlider.addEventListener("input", (e) => {
