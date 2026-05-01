@@ -79,4 +79,4 @@ It uses The Color API to return harmony-based schemes (monochrome, analogic, com
 
 ## Version
 
-Current extension version: `1.0.2`
+Current extension version: `1.0.3`
