@@ -13,6 +13,8 @@ Happy Coding!
 A lightweight Chrome extension that generates color palettes from a selected base color.
 It uses The Color API to return harmony-based schemes (monochrome, analogic, complement, triad, etc.) and lets you copy any hex value with one click.
 
+https://github.com/user-attachments/assets/e5c737c3-5bea-4e7d-a26c-844cef95ec82
+
 ## Features
 
 - Generate a 6-color palette from a chosen base color
