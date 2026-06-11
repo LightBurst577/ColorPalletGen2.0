@@ -6,7 +6,6 @@ https://lightburst577.github.io/ColorPalletGen2.0/
 - Inspired by learning projects and API practice workflows.
 - Palette data powered by The Color API.
 
-Happy Coding!
 
 # Color Palette Generator (Chrome Extension)
 
